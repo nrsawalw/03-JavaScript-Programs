@@ -11,8 +11,10 @@ function removeDuplicates(arr) {
         }
     }
 
-    return arr.slice(0, left + 1); //return the array with unique elements only
+    return slow + 1; //return the count of unique elements
 }
 
 const arr = [1, 1, 2, 2, 3, 4, 4, 5];
-console.log("Array after removing duplicates:", removeDuplicates(arr));
+const count = removeDuplicates(arr);
+console.log("Unique count:", removeDuplicates(arr));
+console.log("Array after removing duplicates:", arr.slice(0, count));
